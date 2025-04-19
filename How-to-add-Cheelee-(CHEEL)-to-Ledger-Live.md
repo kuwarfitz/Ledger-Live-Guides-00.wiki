@@ -79,6 +79,7 @@ If you’re using the browser extension, follow these steps:
     
 *   Next, click the “+” button option to start adding a new token.
     
+![8-35-500x1024](https://github.com/user-attachments/assets/201f6072-f155-4f76-bc9a-454c48536228)
 
 ### **2\. Adding Cheelee (CHEEL) Token**
 
@@ -95,7 +96,7 @@ If you’re using the browser extension, follow these steps:
     
 *   Decimals: Input the number of decimals the token uses. This is typically found along with the contract address.
     
-
+![9-24](https://github.com/user-attachments/assets/b066ffd4-9c26-43f7-ae9b-e728095b3913)
 
 ### **4\. Import Cheelee (CHEEL) Token**
 
@@ -103,5 +104,6 @@ If you’re using the browser extension, follow these steps:
     
 *   Tap “Import” to complete the process.
     
+![10-18](https://github.com/user-attachments/assets/2e60238a-278a-49c5-ad94-6f5cb1beee0e)
 
 You’ve successfully imported the Cheelee (CHEEL) token to your Ledger Trust Wallet.
